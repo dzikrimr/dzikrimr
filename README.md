@@ -5,9 +5,9 @@
 <h3 align="center">Software Developer Specializing in Backend and AI</h3>
 
 <p align="center">
-  Undergraduate IT student at <b>Universitas Brawijaya</b> with a focus on Backend Development, AI/ML,and Mobile.
+  Undergraduate IT student at <b>Universitas Brawijaya</b> with a focus on <b>Backend Development</b>, and <b>AI</b> integration.
   <br>
-  Winner of multiple national awards in software and AI innovation. Passionate about turning complex algorithms into user-friendly digital solutions.
+  Professional experience in backend development, alongside independent software projects and national awards in software and AI innovation. Particularly interested in system architecture and applied AI.
 </p>
 
 <p align="center">
@@ -22,24 +22,10 @@
 
 ### 🛠️ Tech Stack & Specialized Tools
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,js,ts,react,nextjs,tailwind,express,python,tensorflow,pytorch,fastapi,firebase,mysql,postgres,docker&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=laravel,python,nodejs,kotlin,react,nextjs,tensorflow,pytorch,fastapi,firebase,mysql,postgres,redis&theme=dark" />
 </p>
 
 ---
 
 ### 📊 Professional Insights
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=dzikrimr&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&height=180" height="165" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=dzikrimr&layout=compact&theme=tokyonight&hide_border=true&card_width=400&height=180" height="180" />
-</p>
-
-<p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app?user=dzikrimr&theme=tokyonight&hide_border=true" width="90%" />
-</p>
-
----
-
-### ⚡ Activity Overview
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dzikrimr&theme=tokyo-night&area=true&hide_border=true" width="90%" />
-</p>
+[![dzikrimr's GitHubCard](https://githubcard.com/dzikrimr.svg?d=QFCNt7GjlfS7)](https://githubcard.com/dzikrimr/card?utm_source=github&utm_medium=readme)
