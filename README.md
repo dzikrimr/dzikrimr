@@ -17,17 +17,24 @@
   <a href="https://discord.com/users/dzikr19"><img src="https://skillicons.dev/icons?i=discord" height="40" /></a>
 </p>
 
----
-
-
-### 🛠️ Tech Stack & Specialized Tools
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/headers/tech-stack-dark.svg" />
+    <img src="assets/headers/tech-stack-light.svg" width="820" alt="Tech Stack & Specialized Tools" />
+  </picture>
+</p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=laravel,python,nodejs,kotlin,react,nextjs,tensorflow,pytorch,fastapi,firebase,mysql,postgres,redis&theme=dark" />
 </p>
 
----
+<br />
 
-### 📊 Professional Insights
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/headers/professional-insights-dark.svg" />
+    <img src="assets/headers/professional-insights-light.svg" width="820" alt="Professional Insights" />
+  </picture>
+</p>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dzikrimr/dzikrimr/cards/summary-dark.svg" />

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="38" viewBox="0 0 820 38" fill="none" role="img" aria-label="Professional Insights">
+  <title>Professional Insights</title>
+  <defs>
+    <linearGradient id="line-left" x1="10" y1="19" x2="246" y2="19" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A7B8A" stop-opacity="0" />
+      <stop offset="100%" stop-color="#0A7B8A" stop-opacity="0.5" />
+    </linearGradient>
+    <linearGradient id="line-right" x1="574" y1="19" x2="810" y2="19" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A7B8A" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#0A7B8A" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <line x1="10" y1="19" x2="246" y2="19" stroke="url(#line-left)" stroke-width="1" />
+  <rect x="254" y="17.5" width="3" height="3" fill="#0A7B8A" opacity="0.3" />
+  <rect x="260" y="17.5" width="3" height="3" fill="#0A7B8A" opacity="0.6" />
+  <rect x="266" y="17.5" width="3" height="3" fill="#0A7B8A" />
+  <text x="410" y="20" text-anchor="middle" dominant-baseline="middle" fill="#0A7B8A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2.6">PROFESSIONAL INSIGHTS</text>
+  <rect x="551" y="17.5" width="3" height="3" fill="#0A7B8A" />
+  <rect x="557" y="17.5" width="3" height="3" fill="#0A7B8A" opacity="0.6" />
+  <rect x="563" y="17.5" width="3" height="3" fill="#0A7B8A" opacity="0.3" />
+  <line x1="574" y1="19" x2="810" y2="19" stroke="url(#line-right)" stroke-width="1" />
+</svg>

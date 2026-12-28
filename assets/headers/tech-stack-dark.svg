@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="38" viewBox="0 0 820 38" fill="none" role="img" aria-label="Tech Stack and Specialized Tools">
+  <title>Tech Stack &amp; Specialized Tools</title>
+  <defs>
+    <linearGradient id="line-left" x1="10" y1="19" x2="198" y2="19" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D8FE" stop-opacity="0" />
+      <stop offset="100%" stop-color="#00D8FE" stop-opacity="0.55" />
+    </linearGradient>
+    <linearGradient id="line-right" x1="622" y1="19" x2="810" y2="19" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D8FE" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#00D8FE" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <line x1="10" y1="19" x2="198" y2="19" stroke="url(#line-left)" stroke-width="1" />
+  <rect x="206" y="17.5" width="3" height="3" fill="#22E3FF" opacity="0.3" />
+  <rect x="212" y="17.5" width="3" height="3" fill="#22E3FF" opacity="0.6" />
+  <rect x="218" y="17.5" width="3" height="3" fill="#00D8FE" />
+  <text x="410" y="20" text-anchor="middle" dominant-baseline="middle" fill="#22E3FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2.6">TECH STACK &amp; SPECIALIZED TOOLS</text>
+  <rect x="599" y="17.5" width="3" height="3" fill="#00D8FE" />
+  <rect x="605" y="17.5" width="3" height="3" fill="#22E3FF" opacity="0.6" />
+  <rect x="611" y="17.5" width="3" height="3" fill="#22E3FF" opacity="0.3" />
+  <line x1="622" y1="19" x2="810" y2="19" stroke="url(#line-right)" stroke-width="1" />
+</svg>
