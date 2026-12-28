@@ -12,3 +12,9 @@ look:
   color: cyan
   animations: true
   background: none
+
+cards:
+  languages:
+    count: 6
+    hide: [Blade, HTML, CSS]
+    other: false
