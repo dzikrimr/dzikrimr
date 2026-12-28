@@ -10,12 +10,31 @@
   Professional experience in backend development, alongside independent software projects and national awards in software and AI innovation. Particularly interested in system architecture and applied AI.
 </p>
 
-<p align="right">
-  My social media:&nbsp;
-  <a href="https://linkedin.com/in/dzikri-murtadlo"><img src="https://skillicons.dev/icons?i=linkedin" height="18" alt="LinkedIn" /></a>
-  <a href="mailto:dzikrimurtadlo@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="18" alt="Gmail" /></a>
-  <a href="https://instagram.com/dzikrrim"><img src="https://skillicons.dev/icons?i=instagram" height="18" alt="Instagram" /></a>
-  <a href="https://discord.com/users/dzikr19"><img src="https://skillicons.dev/icons?i=discord" height="18" alt="Discord" /></a>
+<p align="center">
+  <a href="https://linkedin.com/in/dzikri-murtadlo">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/social/linkedin-dark.svg" />
+      <img src="assets/social/linkedin-light.svg" height="28" alt="LinkedIn" />
+    </picture>
+  </a>&nbsp;
+  <a href="mailto:dzikrimurtadlo@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/social/gmail-dark.svg" />
+      <img src="assets/social/gmail-light.svg" height="28" alt="Gmail" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://instagram.com/dzikrrim">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/social/instagram-dark.svg" />
+      <img src="assets/social/instagram-light.svg" height="28" alt="Instagram" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://discord.com/users/dzikr19">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/social/discord-dark.svg" />
+      <img src="assets/social/discord-light.svg" height="28" alt="Discord" />
+    </picture>
+  </a>
 </p>
 
 <p align="center">
