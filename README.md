@@ -2,11 +2,12 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&duration=3000&color=00D8FE&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Dzikri+Murtadlo;Backend+Developer+%26+AI+Engineer;Building+Intelligent+Software+Solutions!%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
+<h3 align="center">Software Developer Specializing in Backend and AI</h3>
+
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg" />
-    <img src="assets/intro-light.svg" width="860" alt="Software Developer Specializing in Backend and AI" />
-  </picture>
+  Undergraduate IT student at <b>Universitas Brawijaya</b> with a focus on <b>Backend Development</b>, and <b>AI</b> integration.
+  <br>
+  Professional experience in backend development, alongside independent software projects and national awards in software and AI innovation. Particularly interested in system architecture and applied AI.
 </p>
 
 <p align="center">
