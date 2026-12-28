@@ -10,11 +10,12 @@
   Professional experience in backend development, alongside independent software projects and national awards in software and AI innovation. Particularly interested in system architecture and applied AI.
 </p>
 
-<p align="center">
-  <a href="https://linkedin.com/in/dzikri-murtadlo"><img src="https://skillicons.dev/icons?i=linkedin" height="40" /></a>
-  <a href="mailto:dzikrimurtadlo@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40" /></a>
-  <a href="https://instagram.com/dzikrrim"><img src="https://skillicons.dev/icons?i=instagram" height="40" /></a>
-  <a href="https://discord.com/users/dzikr19"><img src="https://skillicons.dev/icons?i=discord" height="40" /></a>
+<p align="right">
+  My social media:&nbsp;
+  <a href="https://linkedin.com/in/dzikri-murtadlo"><img src="https://skillicons.dev/icons?i=linkedin" height="18" alt="LinkedIn" /></a>
+  <a href="mailto:dzikrimurtadlo@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="18" alt="Gmail" /></a>
+  <a href="https://instagram.com/dzikrrim"><img src="https://skillicons.dev/icons?i=instagram" height="18" alt="Instagram" /></a>
+  <a href="https://discord.com/users/dzikr19"><img src="https://skillicons.dev/icons?i=discord" height="18" alt="Discord" /></a>
 </p>
 
 <p align="center">
