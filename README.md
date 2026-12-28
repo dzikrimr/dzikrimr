@@ -11,30 +11,13 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/dzikri-murtadlo">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/social/linkedin-dark.svg" />
-      <img src="assets/social/linkedin-light.svg" height="28" alt="LinkedIn" />
-    </picture>
-  </a>&nbsp;
-  <a href="mailto:dzikrimurtadlo@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/social/gmail-dark.svg" />
-      <img src="assets/social/gmail-light.svg" height="28" alt="Gmail" />
-    </picture>
-  </a>&nbsp;
-  <a href="https://instagram.com/dzikrrim">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/social/instagram-dark.svg" />
-      <img src="assets/social/instagram-light.svg" height="28" alt="Instagram" />
-    </picture>
-  </a>&nbsp;
-  <a href="https://discord.com/users/dzikr19">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/social/discord-dark.svg" />
-      <img src="assets/social/discord-light.svg" height="28" alt="Discord" />
-    </picture>
-  </a>
+  <a href="https://linkedin.com/in/dzikri-murtadlo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/linkedin-dark.svg" /><img src="assets/social/linkedin-light.svg" height="28" alt="LinkedIn" /></picture></a>
+  &nbsp;
+  <a href="mailto:dzikrimurtadlo@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/gmail-dark.svg" /><img src="assets/social/gmail-light.svg" height="28" alt="Gmail" /></picture></a>
+  &nbsp;
+  <a href="https://instagram.com/dzikrrim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/instagram-dark.svg" /><img src="assets/social/instagram-light.svg" height="28" alt="Instagram" /></picture></a>
+  &nbsp;
+  <a href="https://discord.com/users/dzikr19"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/discord-dark.svg" /><img src="assets/social/discord-light.svg" height="28" alt="Discord" /></picture></a>
 </p>
 
 <p align="center">
