@@ -28,4 +28,23 @@
 ---
 
 ### 📊 Professional Insights
-[![dzikrimr's GitHubCard](https://githubcard.com/dzikrimr.svg?d=QFCNt7GjlfS7)](https://githubcard.com/dzikrimr/card?utm_source=github&utm_medium=readme)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dzikrimr/dzikrimr/cards/summary-dark.svg" />
+    <img src="https://raw.githubusercontent.com/dzikrimr/dzikrimr/cards/summary-light.svg" width="400" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dzikrimr/dzikrimr/cards/languages-dark.svg" />
+    <img src="https://raw.githubusercontent.com/dzikrimr/dzikrimr/cards/languages-light.svg" width="400" alt="Most used languages" />
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dzikrimr/dzikrimr/cards/streaks-dark.svg" />
+    <img src="https://raw.githubusercontent.com/dzikrimr/dzikrimr/cards/streaks-light.svg" width="400" alt="Streaks" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dzikrimr/dzikrimr/cards/weekly-dark.svg" />
+    <img src="https://raw.githubusercontent.com/dzikrimr/dzikrimr/cards/weekly-light.svg" width="400" alt="Weekly rhythm" />
+  </picture>
+</p>

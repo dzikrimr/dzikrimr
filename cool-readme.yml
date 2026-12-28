@@ -1,0 +1,14 @@
+user: dzikrimr
+
+show: [summary, languages, streaks, weekly]
+
+count:
+  private: true
+  orgs: true
+  retroactive: false
+
+look:
+  style: oled
+  color: cyan
+  animations: true
+  background: none
